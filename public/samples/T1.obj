@@ -1,0 +1,15 @@
+# Right triangular wedge: 175 x 261 x 56 mm
+# Extrusion along Z axis (thickness = 56mm), cross section = right triangle (175 x 261 mm)
+v 0 0 0
+v 175 0 0
+v 0 261 0
+v 0 0 56
+v 175 0 56
+v 0 261 56
+# Bottom and Top triangular faces
+f 1 2 3
+f 6 5 4
+# Side quad faces
+f 1 4 5 2
+f 2 5 6 3
+f 3 6 4 1
